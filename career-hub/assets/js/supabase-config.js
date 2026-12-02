@@ -1,0 +1,1 @@
+export const CONFIG={primary:{url:"https://htgzcmplxhifdnzzapak.supabase.co",key:"sb_publishable_Y4qlg0ClScZpHvZrk5lL3w_H8OMoHq9"},secondary:{url:"https://coogryjidljqyzzsymte.supabase.co",key:"sb_publishable_sd9KlBr1NPwmf1hQJvx8fQ_G3Z28H2z"}};
